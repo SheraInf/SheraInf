@@ -69,4 +69,4 @@ Building websites, bots and internal tools for an editing community, including e
 
 ---
 
-<sub>Based in Kazakhstan · International Information Technology University · [GitHub](https://github.com/SheraInf)</sub>
+<sub>International Information Technology University · [GitHub](https://github.com/SheraInf)</sub>
