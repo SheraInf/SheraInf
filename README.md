@@ -1,35 +1,72 @@
-# Sherkhan · Shera
+# Sherkhan Yerkebay / Shera
 
-### AI Development · Machine Learning · Deep Learning
-### Python · Backend Development · Web Development
+**Software developer · Applied AI · AI student at IITU**
 
-AI student at **International Information Technology University (IITU)** focused on AI development, machine learning, deep learning and computer vision. I build Telegram and Discord bots, APIs, automation tools and web interfaces while developing my skills in data analysis, model evaluation and reliable application design.
+I build desktop utilities, automation services and AI applications. I'm particularly interested in software that is fast, practical and easy to use, from a native Windows tool to a Telegram bot or a reproducible machine learning experiment.
 
-## Focus
+[LinkedIn](https://www.linkedin.com/in/sherkhan-yerkebay-4b6b023aa/) · [Repositories](https://github.com/SheraInf?tab=repositories) · [Flick releases](https://github.com/SheraInf/Flick/releases/latest)
 
-- **AI development:** building applications that integrate AI capabilities with practical workflows.
-- **Machine learning & deep learning:** studying predictive modeling, neural networks, model evaluation and computer vision.
-- **Data & research:** statistical analysis, visualization and computer vision research.
-- **Backend:** asynchronous Python, REST APIs and service integrations.
-- **Automation:** Telegram and Discord bots, media processing and admin tools.
-- **Web:** React, Next.js and TypeScript interfaces.
+---
 
-## Selected projects
+## Selected work
 
-| Project | Description |
-| --- | --- |
-| [Telegram Music Bot](https://github.com/SheraInf/shazam-telegram-bot) | Music search, recognition, lyrics and media downloads with Python, aiogram and SQLite. In development. |
-| [Boston Housing Analysis](https://github.com/SheraInf/boston-housing-analysis) | Statistics coursework covering visualization, hypothesis testing and regression in Jupyter. |
-| [Industrial Defect Detection](https://github.com/SheraInf/Diplom-IITU-AI) | Diploma proposal for detecting surface defects with deep learning. Currently in planning. |
+### [Flick](https://github.com/SheraInf/Flick)
 
-## Technologies
+**Rust · Windows 11 · Desktop software**
 
-**AI & ML focus:** Machine Learning, Deep Learning, Computer Vision, Model Evaluation  
-**Backend:** Python, asyncio, FastAPI, aiogram, aiohttp  
-**Frontend:** JavaScript, TypeScript, React, Next.js, HTML, CSS  
-**Data:** SQLite, Pandas, NumPy, Matplotlib, Seaborn, SciPy  
-**Tools:** Git, GitHub, Docker, Jupyter, FFmpeg
+A native radial menu for quick access to everyday tools: screen capture, OCR, QR codes, color picking, clipboard workflows and offline translation.
 
-Currently deepening my knowledge of machine learning, deep learning and computer vision, alongside building reliable backend services and AI-powered applications.
+[Source code](https://github.com/SheraInf/Flick) · [Download](https://github.com/SheraInf/Flick/releases/latest)
 
-[LinkedIn](https://www.linkedin.com/in/sherkhan-yerkebay-4b6b023aa/) · [Public repositories](https://github.com/SheraInf?tab=repositories)
+### [EvidenceChef](https://github.com/SheraInf/evidencechef-nlp-final)
+
+**Python · NLP · LLM evaluation**
+
+A research project that combines an LLM with deterministic evidence checks for food-related questions. Includes controlled experiments, reproducible evaluations and documented limitations, as well as a separate FoodBench-QA experiment.
+
+[Research and code](https://github.com/SheraInf/evidencechef-nlp-final)
+
+### [Shazam Telegram Bot](https://github.com/SheraInf/shazam-telegram-bot)
+
+**Python · aiogram · SQLite · FFmpeg**
+
+An asynchronous Telegram bot for music recognition, search and lyrics. Accepts audio, video and text, with caching and error handling. In development.
+
+[Source code](https://github.com/SheraInf/shazam-telegram-bot)
+
+### [Industrial Defect Detection](https://github.com/SheraInf/Diplom-IITU-AI)
+
+**Computer vision · Deep learning · Diploma project**
+
+A team project at IITU to build an image-based industrial quality inspection system. Currently in the specification and planning stage.
+
+[Project specification](https://github.com/SheraInf/Diplom-IITU-AI)
+
+### Nier Squad
+
+**Community tooling · Web development · Automation**
+
+Building websites, bots and internal tools for an editing community, including event and membership workflows. The development repositories are private.
+
+---
+
+## Technical toolbox
+
+| Area | Technologies |
+| :--- | :--- |
+| **Languages** | Rust, Python, TypeScript, JavaScript |
+| **Backend & automation** | FastAPI, asyncio, aiogram, aiohttp, REST APIs, SQLite |
+| **Frontend** | React, Next.js, HTML, CSS |
+| **AI & data** | PyTorch, NumPy, pandas, Jupyter, model evaluation |
+| **Tools** | Git, GitHub Actions, Docker, FFmpeg |
+
+## How I work
+
+- Prefer simple, maintainable architecture over unnecessary complexity.
+- Care about performance, reproducibility and clear documentation.
+- Test real workflows, account for failure cases and make results understandable.
+- Keep learning by building complete projects and improving them over time.
+
+---
+
+<sub>Based in Kazakhstan · International Information Technology University · [GitHub](https://github.com/SheraInf)</sub>
